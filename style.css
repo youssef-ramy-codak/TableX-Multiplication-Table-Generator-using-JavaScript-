@@ -1,0 +1,83 @@
+/* تحسين عام */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #111;
+  color: #fff;
+  padding: 20px;
+}
+
+/* صندوق الإدخال */
+input {
+  padding: 10px;
+  margin: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  width: 100%;
+  max-width: 300px;
+}
+
+/* الأزرار */
+button {
+  padding: 10px 15px;
+  margin: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #00c853;
+  color: white;
+  width: 100%;
+  max-width: 200px;
+}
+
+button:hover {
+  background: #00e676;
+}
+
+/* صندوق النتائج */
+.box {
+  margin-top: 20px;
+  display: inline-block;
+  text-align: left;
+  background: #222;
+  padding: 15px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 350px;
+}
+
+/* عناصر الجدول */
+.item {
+  padding: 5px 0;
+  border-bottom: 1px solid #333;
+  font-size: 16px;
+}
+
+/* 📱 Media Query للموبايل */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 22px;
+  }
+
+  .box {
+    max-width: 100%;
+  }
+
+  input, button {
+    font-size: 14px;
+  }
+
+  .item {
+    font-size: 14px;
+  }
+}
+
+.logo {
+  color: #00c853;
+}
